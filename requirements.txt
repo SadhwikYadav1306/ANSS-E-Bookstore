@@ -1,0 +1,30 @@
+# AI for Predicting Quantum Events - Requirements
+
+# Core ML Libraries
+numpy==1.24.3
+pandas==2.1.0
+scikit-learn==1.3.0
+tensorflow==2.14.0
+joblib==1.3.2
+
+# Visualization
+matplotlib==3.8.0
+seaborn==0.13.0
+plotly==5.17.0
+
+# Streamlit Frontend
+streamlit==1.28.0
+
+# Report Generation
+fpdf==1.7.2
+reportlab==4.0.5
+
+# Jupyter Notebook
+jupyter==1.0.0
+ipykernel==6.25.2
+notebook==7.0.4
+
+# Utilities
+scipy==1.11.3
+pillow==10.0.1
+openpyxl==3.1.2
